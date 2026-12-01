@@ -1,0 +1,9 @@
+{
+  "variable_checked": "AGEGR1",
+  "sap_rule_summary": "Categorized as '<65' if AGE < 65, and '>=65' if AGE >= 65.",
+  "flagged_subjects": [
+    "SUBJ-103"
+  ],
+  "qc_details": "Subject SUBJ-103 has AGE = 65, but AGEGR1 is '<65'. According to the SAP rule, AGEGR1 should be '>=65' for AGE >= 65.",
+  "qc_status": "FAIL"
+}
