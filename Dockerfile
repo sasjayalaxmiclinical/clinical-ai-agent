@@ -13,3 +13,8 @@ COPY mock_data.py agent.py ./
 
 # Run the agent when container starts (expects GOOGLE_API_KEY at runtime)
 CMD ["python", "agent.py"]
+# for amazon_bedrock
+COPY mock_data.py agent.py agent_bedrock.py ./
+
+# Run the AWS Bedrock production agent by default
+CMD ["python", "agent_bedrock.py"]
